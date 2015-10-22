@@ -1,8 +1,8 @@
-Wiki Divertrip.
+# Wiki Divertrip.
 
 Página para conocer la forma de trabajo con la cual se está desarrollando el backend de Divertrip.
 
-## Forma de trabajo ## 
+## Forma de trabajo
 
 Utilizar las ramas como corresponde, esto quiere decir, no crear ramas con nombres no significativos del tipo: "asdasd", "estesi", "estesiquesi", "versionfinal", "versionfinalfinal", etc.
 
